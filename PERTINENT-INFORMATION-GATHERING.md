@@ -16,3 +16,22 @@ mental requirements as well. Processes and systems can also be automated. Automa
 important role in the world economy and in daily experience. Engineers strive to combine automated devices with
 mathematical and organizational tools to create complex systems for a rapidly expanding range of applications and
 human activities.
+## Concept of Box Transfer Machine
+
+
+
+
+
+
+
+
+
+
+
+
+## References
+1. S.K. Hajra Choudhry and A.K. Hajra Choudhry, Workshop Technology (VOL II).
+1. Mechatronics – Electronic Control Systems in Mechanical and electrical Engineering – By: W. Bolton.
+1. Mechatronics and measurement systems - By: DAVID G. ALCIATORE and MICHAEL B. HISTAND.
+1. “A Review on Kinematic and Dynamic Analysis of Mechanism” by Shrikant R. Patel, D. S. Patel, B. D. Patel
+ Research Scholar, Associate Professor, Assistant Professor.
