@@ -1,1 +1,18 @@
-HI
+# Box Transfer Machine
+## Introduction
+The box moving or shifting set up has a simple mechanism, operated with crank and links arrangement. As by the
+electric motor rotary motion is converted into the To and Fro motion of the linkages, it takes very simple. The rotary
+motion is converted in to linear motion by the crank and mechanical linkages' arrangement. The conveyor system is
+either continuous movement or if the time delay is to be produced there will be definite requirement of software
+programming which will be costly. So a basic module of moving packages is designed with time delay which can be
+used to do alterations if required in the package or move the package for any other purpose. This invention relates to improvements in transfer and conveying devices, and it relates particularly to devices for transferring set-up
+cardboard boxes from a box folding or forming machine to the operator of a semi-automatic box wrapping machine.
+A great many manufacturers of fancy wrapped or covered cardboard boxes used for packaging candies, cakes and
+other confections, cosmetics and other articles are equipped computer-aided technologies [CAD, CAM]), to control
+industrial machinery and processes, reducing the need for human intervention. In the scope of industrialization,
+automation is a step beyond mechanization. Whereas mechanization provided human operators with machinery to
+assist them with the muscular requirements of work, automation greatly reduces the need for human sensory and
+mental requirements as well. Processes and systems can also be automated. Automation plays an increasingly
+important role in the world economy and in daily experience. Engineers strive to combine automated devices with
+mathematical and organizational tools to create complex systems for a rapidly expanding range of applications and
+human activities.
