@@ -47,6 +47,21 @@ mechanical linkages arrangement.
   Power source
   Bearings
   Bolts
+## APPLICATIONS
+ It can be used to replace thread mill mechanism in 
+industries.
+ Transferring the boxes from one place to another in the 
+sections of assembly lines and packing lines etc in the 
+industry.
+ Heavy tools and parts can easily be transport to one 
+workstation to another workstation.
+ Creating an unsophisticated and simple balance line in 
+the assembly line.
+ Wildly used in box folding or forming machine to the 
+operator of a semi-automatic box wrapping machine
+ Real life home applications Sewing machine etc.
+ Agricultural applications seed sowing machines
+ Heavy applications container liftings
 ## References
 1. S.K. Hajra Choudhry and A.K. Hajra Choudhry, Workshop Technology (VOL II).
 1. Mechatronics – Electronic Control Systems in Mechanical and electrical Engineering – By: W. Bolton.
