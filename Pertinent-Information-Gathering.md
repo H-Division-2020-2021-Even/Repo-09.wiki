@@ -14,18 +14,21 @@ important role in the world economy and in daily experience. Engineers strive to
 mathematical and organizational tools to create complex systems for a rapidly expanding range of applications and
 human activities.
 ## Concept of Box Transfer Machine
-
-
-
-
-
-
-
-
-
-
-
-
+## LINKAGE MECHANISM
+Linkage Mechanism is an assembly of joints and links 
+connected to manage forces and movement to produce linear 
+momentum. In a linkage mechanism starting momentum 
+after the motor is achieved by structural connection of two 
+or more levers together or a single triangular shaped plate. 
+Linkages can be designed to change the direction of a force 
+here circular motion is converted into linear motion. Many 
+different fasteners are used to connect linkages together yet 
+allow them to move freely such as pins, end-threaded bolts 
+with nuts, and loosely fitted rivets. The connections between 
+links are providing ideal movement, pure rotation or sliding 
+for example, and are called joints. A linkage modeled as a 
+network of rigid links and ideal joints is called a kinematic 
+chain.
 ## References
 1. S.K. Hajra Choudhry and A.K. Hajra Choudhry, Workshop Technology (VOL II).
 1. Mechatronics – Electronic Control Systems in Mechanical and electrical Engineering – By: W. Bolton.
