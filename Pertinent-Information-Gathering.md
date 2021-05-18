@@ -39,6 +39,14 @@ classed as an eight-bar linkage, it can be rotated through
 360° without changing its function. The rotary motion is 
 converted into linear motion by the crank and 
 mechanical linkages arrangement.
+## PARTS
+  Metal connecting links 
+  Metal Frame
+  Metal Crank
+  DC motor
+  Power source
+  Bearings
+  Bolts
 ## References
 1. S.K. Hajra Choudhry and A.K. Hajra Choudhry, Workshop Technology (VOL II).
 1. Mechatronics – Electronic Control Systems in Mechanical and electrical Engineering – By: W. Bolton.
