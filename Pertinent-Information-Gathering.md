@@ -29,6 +29,16 @@ links are providing ideal movement, pure rotation or sliding
 for example, and are called joints. A linkage modeled as a 
 network of rigid links and ideal joints is called a kinematic 
 chain.
+## PUSH-PULL LINKAGE
+The box moving mechanism has a simple mechanism 
+and is operated with a crank and links arrangement. Here the 
+electric motor rotary motion is converted into the To and 
+Fro motion or linear motion of the link. the output link 
+moves in the same direction as the input link. Technically 
+classed as an eight-bar linkage, it can be rotated through 
+360° without changing its function. The rotary motion is 
+converted into linear motion by the crank and 
+mechanical linkages arrangement.
 ## References
 1. S.K. Hajra Choudhry and A.K. Hajra Choudhry, Workshop Technology (VOL II).
 1. Mechatronics – Electronic Control Systems in Mechanical and electrical Engineering – By: W. Bolton.
