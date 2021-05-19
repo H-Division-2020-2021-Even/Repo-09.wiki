@@ -40,6 +40,7 @@ classed as an eight-bar linkage, it can be rotated through
 converted into linear motion by the crank and 
 mechanical linkages arrangement.
 ## SLIDER-CRANK MECHANISM 
+
 Slider-crank Mechanism is an arrangement of mechanical parts designed to convert straight line motion to rotary
 motion, as in a reciprocating piston engine, or it is used to convert rotary motion to straight line motion as in a
 reciprocating pump. Internal combustion engines are a common example of this mechanism, where combustion
