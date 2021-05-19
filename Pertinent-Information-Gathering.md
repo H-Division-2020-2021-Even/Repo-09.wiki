@@ -40,6 +40,16 @@ classed as an eight-bar linkage, it can be rotated through
 converted into linear motion by the crank and 
 mechanical linkages arrangement.
 ## SLIDER-CRANK MECHANISM 
+Slider-crank Mechanism is an arrangement of mechanical parts designed to convert straight line motion to rotary
+motion, as in a reciprocating piston engine, or it is used to convert rotary motion to straight line motion as in a
+reciprocating pump. Internal combustion engines are a common example of this mechanism, where combustion
+in a cylinder creates pressure which drives a piston. The linear motion of the piston is converted into rotational
+motion at the crank through a mutual link, referred to as the connecting rod. As the geometry of the crank forces
+the conversion of linear motion to rotational, shaking forces are generated and applied to the crank’s housing.
+The shaking forces result in vibrations which impede the operation of the engine.
+Slider-crank mechanism is used to transform rotational motion into translational motion by means of a rotating
+driving beam, a connection rod and a sliding body. In the present example, a flexible body is used for the
+connecting rod. The sliding mass is not allowed to rotate and revolute joints are used to connect the bodies.
 ## PARTS
  1. Metal connecting links 
 1.   Metal Frame
