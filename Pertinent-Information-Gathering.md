@@ -14,6 +14,7 @@ important role in the world economy and in daily experience. Engineers strive to
 mathematical and organizational tools to create complex systems for a rapidly expanding range of applications and
 human activities.
 ## Concept of Box Transfer Machine
+![AlienatedQualifiedIslandcanary-max-1mb](https://user-images.githubusercontent.com/83605785/118877001-8b6eb800-b90b-11eb-967d-3809c8220959.gif)
 ## LINKAGE MECHANISM
 Linkage Mechanism is an assembly of joints and links 
 connected to manage forces and movement to produce linear 
