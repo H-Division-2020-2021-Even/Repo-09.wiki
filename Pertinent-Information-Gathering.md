@@ -62,11 +62,17 @@ connecting rod. The sliding mass is not allowed to rotate and revolute joints ar
 1.   Bearings
 1.   Bolts
 ## Existing Machines:
-## 1. Conveyer Belt System:
-![Conveyer machine](https://user-images.githubusercontent.com/83605785/118869797-75f59000-b903-11eb-9d31-2c777be4cb0f.jpg)
+## 1. Conveyor Belt System:
+![Conveyor machine](https://user-images.githubusercontent.com/83605785/118869797-75f59000-b903-11eb-9d31-2c777be4cb0f.jpg)
 
- Belt conveyors can be used to transport products in a straight line or through changes in elevation or direction. For conveying Bulk Materials like Grains, Ore, Coal, Sand etc., over gentle slopes or gentle curvatures, a troughed belt conveyor is used. The trough of the belt ensures that the flowable material is contained within the edges of the belt. The trough is achieved by keeping the idler rollers in an angle to the horizontal at the sides of the idler frame. A Pipe Conveyor is used for material travel paths that require sharper bends and inclines up to 35 degrees. A pipe conveyor features the edges of the belt being rolled together to form a circular section like a pipe. Like a Troughed Belt Conveyor, a Pipe Conveyor also uses idler rollers. However, in this case, the idler frame completely surrounds the conveyor belt helping it to retain the pipe section while pushing it forward. In the case of travel paths requiring high angles and snake-like curvatures, a Sandwich Belt is used.  The sandwich belt design enables materials carried to travel along a path of high inclines up to 90-degree angles, enabling a vertical path as opposed to a horizontal one.  This transport option is also powered by idlers.
-
+ Belt conveyors can be used to transport products in a straight line or through changes in elevation or direction. For conveying Bulk Materials like Grains, Ore, Coal, Sand etc., over gentle slopes or gentle curvatures, a toughed belt conveyor is used. The trough of the belt ensures that the flow able material is contained within the edges of the belt. The trough is achieved by keeping the idler rollers in an angle to the horizontal at the sides of the idler frame. A Pipe Conveyor is used for material travel paths that require sharper bends and inclines up to 35 degrees. A pipe conveyor features the edges of the belt being rolled together to form a circular section like a pipe. Like a Toughed Belt Conveyor, a Pipe Conveyor also uses idler rollers. However, in this case, the idler frame completely surrounds the conveyor belt helping it to retain the pipe section while pushing it forward. In the case of travel paths requiring high angles and snake-like curvatures, a Sandwich Belt is used.  The sandwich belt design enables materials carried to travel along a path of high inclines up to 90-degree angles, enabling a vertical path as opposed to a horizontal one.  This transport option is also powered by idlers.
+The basic types of Conveyor Belts are:
+1. Roller Bed Conveyor Belts.
+Flat Belt Conveyors
+Modular Belt Conveyors
+Curved Belt Conveyors
+Incline/Decline Belt Conveyors
+Sanitary and Wash-down Conveyors
 
 ## APPLICATIONS
  1. It can be used to replace thread mill mechanism in industries.
