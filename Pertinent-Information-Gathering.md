@@ -47,8 +47,8 @@ mechanical linkages arrangement.
 1.   Power source
 1.   Bearings
 1.   Bolts
-Existing Machines:
-1. Conveyer Belt System:
+## Existing Machines:
+### 1. Conveyer Belt System:
 
 ## APPLICATIONS
  1. It can be used to replace thread mill mechanism in industries.
