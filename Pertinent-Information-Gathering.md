@@ -40,13 +40,13 @@ classed as an eight-bar linkage, it can be rotated through
 converted into linear motion by the crank and 
 mechanical linkages arrangement.
 ## PARTS
-  Metal connecting links 
-  Metal Frame
-  Metal Crank
-  DC motor
-  Power source
-  Bearings
-  Bolts
+ 1. Metal connecting links 
+1.   Metal Frame
+1.   Metal Crank
+1.   DC motor
+1.   Power source
+1.   Bearings
+1.   Bolts
 ## APPLICATIONS
  It can be used to replace thread mill mechanism in 
 industries.
