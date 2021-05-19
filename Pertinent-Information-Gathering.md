@@ -39,6 +39,7 @@ classed as an eight-bar linkage, it can be rotated through
 360° without changing its function. The rotary motion is 
 converted into linear motion by the crank and 
 mechanical linkages arrangement.
+## SLIDER-CRANK MECHANISM 
 ## PARTS
  1. Metal connecting links 
 1.   Metal Frame
