@@ -48,18 +48,11 @@ mechanical linkages arrangement.
 1.   Bearings
 1.   Bolts
 ## APPLICATIONS
- 1. It can be used to replace thread mill mechanism in 
-1. industries.
-1.  Transferring the boxes from one place to another in the 
-1. sections of assembly lines and packing lines etc in the 
-1. industry.
-1.  Heavy tools and parts can easily be transport to one 
-1. workstation to another workstation.
-1.  Creating an unsophisticated and simple balance line in 
-1. the assembly line.
-1.  Wildly used in box folding or forming machine to the 
-1. operator of a semi-automatic box wrapping machine
-1.  Real life home applications Sewing machine etc.
+ 1. It can be used to replace thread mill mechanism in industries.
+1.  Transferring the boxes from one place to another in the sections of assembly lines and packing lines etc in the industry.
+1.  Heavy tools and parts can easily be transport to one workstation to another workstation.
+1.  Creating an unsophisticated and simple balance line in the assembly line.
+1.  Wildly used in box folding or forming machine to the operator of a semi-automatic box wrapping machine Real life home applications Sewing machine etc.
 1.  Agricultural applications seed sowing machines
 1.  Heavy applications container liftings
 ## References
