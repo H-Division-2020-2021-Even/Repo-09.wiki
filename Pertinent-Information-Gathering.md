@@ -49,6 +49,9 @@ mechanical linkages arrangement.
 1.   Bolts
 ## Existing Machines:
 ### 1. Conveyer Belt System:
+           Belt conveyors can be used to transport products in a straight line or through changes in elevation or direction. For conveying Bulk Materials like Grains, Ore, Coal, Sand etc., over gentle slopes or gentle curvatures, a troughed belt conveyor is used. The trough of the belt ensures that the flowable material is contained within the edges of the belt. The trough is achieved by keeping the idler rollers in an angle to the horizontal at the sides of the idler frame. A Pipe Conveyor is used for material travel paths that require sharper bends and inclines up to 35 degrees.[2] A pipe conveyor features the edges of the belt being rolled together to form a circular section like a pipe. Like a Troughed Belt Conveyor, a Pipe Conveyor also uses idler rollers. However, in this case, the idler frame completely surrounds the conveyor belt helping it to retain the pipe section while pushing it forward. In the case of travel paths requiring high angles and snake-like curvatures, a Sandwich Belt is used.  The sandwich belt design enables materials carried to travel along a path of high inclines up to 90-degree angles,[3] enabling a vertical path as opposed to a horizontal one.  This transport option is also powered by idlers.
+
+
 
 ## APPLICATIONS
  1. It can be used to replace thread mill mechanism in industries.
