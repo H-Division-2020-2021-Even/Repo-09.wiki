@@ -68,11 +68,11 @@ connecting rod. The sliding mass is not allowed to rotate and revolute joints ar
  Belt conveyors can be used to transport products in a straight line or through changes in elevation or direction. For conveying Bulk Materials like Grains, Ore, Coal, Sand etc., over gentle slopes or gentle curvatures, a toughed belt conveyor is used. The trough of the belt ensures that the flow able material is contained within the edges of the belt. The trough is achieved by keeping the idler rollers in an angle to the horizontal at the sides of the idler frame. A Pipe Conveyor is used for material travel paths that require sharper bends and inclines up to 35 degrees. A pipe conveyor features the edges of the belt being rolled together to form a circular section like a pipe. Like a Toughed Belt Conveyor, a Pipe Conveyor also uses idler rollers. However, in this case, the idler frame completely surrounds the conveyor belt helping it to retain the pipe section while pushing it forward. In the case of travel paths requiring high angles and snake-like curvatures, a Sandwich Belt is used.  The sandwich belt design enables materials carried to travel along a path of high inclines up to 90-degree angles, enabling a vertical path as opposed to a horizontal one.  This transport option is also powered by idlers.
 The basic types of Conveyor Belts are:
 1. Roller Bed Conveyor Belts.
-Flat Belt Conveyors
-Modular Belt Conveyors
-Curved Belt Conveyors
-Incline/Decline Belt Conveyors
-Sanitary and Wash-down Conveyors
+1. Flat Belt Conveyors.
+1. Modular Belt Conveyors.
+1. Curved Belt Conveyors.
+1. Incline/Decline Belt Conveyors.
+1. Sanitary and Wash-down Conveyors.
 
 ## APPLICATIONS
  1. It can be used to replace thread mill mechanism in industries.
