@@ -40,6 +40,7 @@ classed as an eight-bar linkage, it can be rotated through
 360° without changing its function. The rotary motion is 
 converted into linear motion by the crank and 
 mechanical linkages arrangement.
+![Pull- Push linkage ](https://lh3.googleusercontent.com/proxy/ikRi1Mw_-zUAVFjyWzeVFnYvalWffXYMCpWIkPH0JFQ7j-OH1qvQzGCY-hFsLtyAL-j7ktZaXh8RqZiQy5Y0o1ou50P2VhZvouyCbiBoYwNhVtYUUL2WISeQ)
 ## SLIDER-CRANK MECHANISM 
 ![Slider Crank](https://user-images.githubusercontent.com/83605785/118875864-31212780-b90a-11eb-98bd-d9681a95c051.gif)
 
