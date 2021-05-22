@@ -77,6 +77,7 @@ The basic types of Conveyor Belts are:
  ## DIY Project
  ### BOX SHIFTER
  ![Box shifter](http://nevonprojects.com/wp-content/uploads/2018/12/Box-shifter-mechanisam-Block.jpg)
+ REF-https://nevonprojects.com/box-transport-mechanism-project/
 
 
 ## APPLICATIONS
