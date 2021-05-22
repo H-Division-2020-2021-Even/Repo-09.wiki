@@ -54,6 +54,15 @@ The shaking forces result in vibrations which impede the operation of the engine
 Slider-crank mechanism is used to transform rotational motion into translational motion by means of a rotating
 driving beam, a connection rod and a sliding body. In the present example, a flexible body is used for the
 connecting rod. The sliding mass is not allowed to rotate and revolute joints are used to connect the bodies.
+## INVERSION OF 4 BAR MECHANISM
+A mechanism is one in which one of the links of a kinematic chain is fixed. Different mechanisms can be obtained by fixing different links of the same kinematic chain. These are called as inversions of the mechanism. By changing the fixed link, the number of mechanisms which can be obtained is equal to the number of links. Excepting the original mechanism, all other mechanisms will be known as inversions of original mechanism. The inversion of a mechanism does not change the motion of its links relative to each other.
+
+One of the most useful and most common mechanisms is the four-bar linkage. In this mechanism, the link which can make complete rotation is known as crank (link 2). The link which oscillates is known as rocker or lever (link 4). And the link connecting these two is known as coupler (link 3). Link 1 is the frame.
+![Inversion of 4 bar mechanism](https://2.bp.blogspot.com/-zbWoj0xaAPM/WibLdFp32gI/AAAAAAAAAJg/6pRVTKUuiiED3Q2zDwwW1JCIrW2ccPHtQCLcBGAs/s1600/Beam-Engine.JPG)
+
+
+
+
 ## Components-
  1. Metal connecting links 
 1.   Metal Frame
