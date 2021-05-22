@@ -103,3 +103,11 @@ The basic types of Conveyor Belts are:
 1. Mechatronics and measurement systems - By: DAVID G. ALCIATORE and MICHAEL B. HISTAND.
 1. “A Review on Kinematic and Dynamic Analysis of Mechanism” by Shrikant R. Patel, D. S. Patel, B. D. Patel
  Research Scholar, Associate Professor, Assistant Professor.
+
+## COMPONENTS
+|SI.No|Components|Mechanism|Links|
+|-----|----------|---------|-----|
+|1|Linkages|To provide relative motion||
+|2|DC Moter| It is easy to operate and control speeds.|
+|3|Wooden Frame|Wooden frame acts as the skeleton to the whole prototype providing support to whole mechanism||
+|4|Bearings|Bearing constrains relative motion between moving parts to only the desired motion||
