@@ -74,6 +74,12 @@ The basic types of Conveyor Belts are:
 1. Curved Belt Conveyors.
 1. Incline/Decline Belt Conveyors.
 1. Sanitary and Wash-down Conveyors.
+## DIY Project
+### Solar Oven
+ ### Working
+  Solar ovens made in this way are also known as collector boxes since they collect sunlight inside them. As your oven sits in the sun, the sun’s rays get reflected by the shining aluminium foil, a good reflector, into its interiors. Now, the base of the oven, being a good absorber of the incoming sunlight raises the temperature while cooking the food in the process. The newspaper rolls do not allow the trapped heat to escape from the sides of the arrangement.
+
+![Solar Oven](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1J79jViWeTs-QyTn2TzU8kt-tpY1pSIiZdQ&usqp=CAU)
 
 ## APPLICATIONS
  1. It can be used to replace thread mill mechanism in industries.
