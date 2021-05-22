@@ -107,7 +107,7 @@ The basic types of Conveyor Belts are:
 ## COMPONENTS
 |SI.No|Components|Mechanism|Links|
 |-----|----------|---------|-----|
-|1|Linkages|To provide relative motion||
-|2|DC Moter| It is easy to operate and control speeds.|
-|3|Wooden Frame|Wooden frame acts as the skeleton to the whole prototype providing support to whole mechanism||
-|4|Bearings|Bearing constrains relative motion between moving parts to only the desired motion||
+|1|Linkages|To provide relative motion|https://en.wikipedia.org/wiki/Linkage_(mechanical)|
+|2|DC Moter| It is easy to operate and control speeds.|https://en.wikipedia.org/wiki/DC_motor|
+|3|Wooden Frame|Wooden frame acts as the skeleton to the whole prototype providing support to whole mechanism|https://en.wikipedia.org/wiki/Framing_(construction)|
+|4|Bearings|Bearing constrains relative motion between moving parts to only the desired motion|https://en.wikipedia.org/wiki/Bearing_(mechanical)|
