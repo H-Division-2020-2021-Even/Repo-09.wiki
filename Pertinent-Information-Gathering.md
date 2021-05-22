@@ -54,7 +54,7 @@ The shaking forces result in vibrations which impede the operation of the engine
 Slider-crank mechanism is used to transform rotational motion into translational motion by means of a rotating
 driving beam, a connection rod and a sliding body. In the present example, a flexible body is used for the
 connecting rod. The sliding mass is not allowed to rotate and revolute joints are used to connect the bodies.
-## PARTS
+## Components-
  1. Metal connecting links 
 1.   Metal Frame
 1.   Metal Crank
