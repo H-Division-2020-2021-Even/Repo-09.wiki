@@ -87,7 +87,14 @@ The basic types of Conveyor Belts are:
  ### BOX SHIFTER
  ![Box shifter](http://nevonprojects.com/wp-content/uploads/2018/12/Box-shifter-mechanisam-Block.jpg)
  REF-https://nevonprojects.com/box-transport-mechanism-project/
+ ### PUSH BASED BOX TRANSFER MACHINE
+ ![Push Based Box Transfer Machine](https://nevonprojects.com/wp-content/uploads/2019/07/Simulation-of-Box-Transport-Mechanism-lower.jpg)
 
+ REF-https://www.google.com/url?sa=i&url=https%3A%2F%2Fnevonprojects.com%2Fpush-based-box-transport-mechanism%2F&psig=AOvVaw02iae736O43pE8xRs--51L&ust=1621820460574000&source=images&cd=vfe&ved=2ahUKEwjvi-eU1t7wAhULSCsKHfnEDp8Qr4kDegUIARDBAQ
+ ### BOX TRANSFER MACHINE
+ ![Box transfer machine](https://i2.wp.com/myengineeringprojects.in/wp-content/uploads/2020/02/large-1.png?resize=450%2C338&ssl=1)
+
+ REF-https://www.google.com/url?sa=i&url=https%3A%2F%2Fmyengineeringprojects.in%2Fbox-shifting-mechanism%2F&psig=AOvVaw02iae736O43pE8xRs--51L&ust=1621820460574000&source=images&cd=vfe&ved=2ahUKEwjvi-eU1t7wAhULSCsKHfnEDp8Qr4kDegUIARD-AQ
 
 ## APPLICATIONS
  1. It can be used to replace thread mill mechanism in industries.
