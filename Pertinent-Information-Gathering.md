@@ -61,7 +61,13 @@ One of the most useful and most common mechanisms is the four-bar linkage. In th
 ![Inversion of 4 bar mechanism](https://2.bp.blogspot.com/-zbWoj0xaAPM/WibLdFp32gI/AAAAAAAAAJg/6pRVTKUuiiED3Q2zDwwW1JCIrW2ccPHtQCLcBGAs/s1600/Beam-Engine.JPG)
 
 
-
+## COMPONENTS
+|SI.No|Components|Mechanism|Links|
+|-----|----------|---------|-----|
+|1|Linkages|To provide relative motion|https://en.wikipedia.org/wiki/Linkage_(mechanical)|
+|2|DC Moter| It is easy to operate and control speeds.|https://en.wikipedia.org/wiki/DC_motor|
+|3|Wooden Frame|Wooden frame acts as the skeleton to the whole prototype providing support to whole mechanism|https://en.wikipedia.org/wiki/Framing_(construction)|
+|4|Bearings|Bearing constrains relative motion between moving parts to only the desired motion|https://en.wikipedia.org/wiki/Bearing_(mechanical)|
 
 ## Components-
  1. Metal connecting links 
@@ -111,10 +117,3 @@ The basic types of Conveyor Belts are:
 1. “A Review on Kinematic and Dynamic Analysis of Mechanism” by Shrikant R. Patel, D. S. Patel, B. D. Patel
  Research Scholar, Associate Professor, Assistant Professor.
 
-## COMPONENTS
-|SI.No|Components|Mechanism|Links|
-|-----|----------|---------|-----|
-|1|Linkages|To provide relative motion|https://en.wikipedia.org/wiki/Linkage_(mechanical)|
-|2|DC Moter| It is easy to operate and control speeds.|https://en.wikipedia.org/wiki/DC_motor|
-|3|Wooden Frame|Wooden frame acts as the skeleton to the whole prototype providing support to whole mechanism|https://en.wikipedia.org/wiki/Framing_(construction)|
-|4|Bearings|Bearing constrains relative motion between moving parts to only the desired motion|https://en.wikipedia.org/wiki/Bearing_(mechanical)|
