@@ -59,14 +59,3 @@ Step 1: Prepare a list of design functions
 ### Problem definition version 1.3:-
 Design a fully automatic box transferring machine, which is able to do accurate and hygienic transferring process,it should be portable and user-friendly. Macine should not exceed the volume of 8 cubic feet, should be able to transfer atleast 3 boxes per minute of same size, budget to build should not exceed Rs. 4000 and it should work continuously for 3 hours.
 
-## Morphological Chart
- |Serial No|Subfunction|Means 1|Means 2|Means 3|Means 4|
- |---------|-----------|-------|-------|-------|-------|
- |1|Sensing The Boxes|Infsred sensor|Proximity sensor|Ultrasonic sensor|Electric sensor|
- |2|Box movements|Chute conveyer|Conveyer belt|Roller coveyer|Pneumatic conveyer|
- |3|Placing boxes|Slider|Robotic arm|Vertical pipe||
- |4|Completion indicator|Buzzer|Speaker|LED screen|LED light|
- |5|On\Off|Switch|Timer switch|Pedal Switch|Key Switch|
- |6|Speed control|DC Motor|Stepper Motor|Servos Motor|Induction Motor|
- |7|Box Holder|Mechanical Arm|Vertical side support|Gripper Belt|Robotic clamp|
- |8|Specific size of box|Magnetic Sorting|Optical Sorting|Sensor Sorting||
