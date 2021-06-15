@@ -4,8 +4,8 @@
 |-----|-------------------------------|-----------------------------------|        
 |1|To Transfer the box one by one|Placing the box on racks|
 |2|Machine should be User friendly|Adjusting time with User Perspective|
-|3||Maintaining Gap Between the box|
-|4||Holding the box tightly|
+|3|Able to transfer heavy weight box|Maintaining Gap Between the box|
+|4|Machine and User's Safety|Holding the box tightly|
 |5||Buzzer After Completion|
 |6||Warning of the Max Load|
 |7||Alert Buzzer for gap of the boxes|
@@ -15,9 +15,9 @@
 ![Untitled](https://user-images.githubusercontent.com/83605785/122109614-30ad7b00-ce3b-11eb-9161-90481cf5e7d3.png)
 ## 2.4 Sub Systems Identified
 ***
-1.Box Handling Unit.
-2.Interface Unit
-3.Casing
+1. Box Handling Unit.
+1. Interface Unit
+1. Casing
 ## 2.5 Morphological Chart
  |Serial No|Subfunction|Means 1|Means 2|Means 3|Means 4|
  |---------|-----------|-------|-------|-------|-------|
@@ -29,19 +29,6 @@
  |6|Speed control|DC Motor![Dc motor](https://user-images.githubusercontent.com/83605785/120936915-2d720b00-c728-11eb-919d-57825a76d7ac.jpg)|Stepper Motor![Stepper Motor](https://user-images.githubusercontent.com/83605785/122097249-19679100-ce2d-11eb-95bf-3256fe76981a.jpeg)|Servos Motor![Servos Motor](https://user-images.githubusercontent.com/83605785/122097731-a1e63180-ce2d-11eb-816a-76588d738a42.jpeg)|Induction Motor![Induction](https://user-images.githubusercontent.com/83605785/122097986-e70a6380-ce2d-11eb-9ebe-79d539051621.jpeg)|
  |7|Box Holder|Mechanical Arm|Vertical side support![Vertical Side Support](https://user-images.githubusercontent.com/83605785/122103501-5420f780-ce34-11eb-94be-d445d8e3e7c5.jpeg)|Gripper Belt![Gripper belt](https://user-images.githubusercontent.com/83605785/122103556-626f1380-ce34-11eb-8743-528ed0075c98.jpeg)|Robotic clamp![Robotic clamp](https://user-images.githubusercontent.com/83605785/122103621-73b82000-ce34-11eb-884c-d48b8360dc82.jpeg)|
  |8|Specific size of box|Magnetic Sorting|Optical Sorting|Sensor Sorting||
-## PUGH CHART
- |Design Objectives | Weightage |Design 1|Design 2|Design 3|Design 4|
- |------------------|-----------|--------|--------|--------|--------|
- |Aesthetics|3|+|Datum|++|--|
- |Cost|5|++|Datum|-|+|
- |Installation|2|0|Datum|--|++|
- |Safety|5|++|Datum|+|--|
- |Ease of Use|7|+|Datum|--|++|
- |Maintenance|3|+|Datum|++|--|
- |Space|2|--|Datum|++|-|
- |+Score| |33| |27|23|
- |-Score| |4| |14|30|
- |Total| |29|0|13|-7|
 
 ## _**2.6 Concept Generation.**_
 ***
