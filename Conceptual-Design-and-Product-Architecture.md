@@ -21,3 +21,6 @@
  |6|Speed control|DC Motor![Dc motor](https://user-images.githubusercontent.com/83605785/120936915-2d720b00-c728-11eb-919d-57825a76d7ac.jpg)|Stepper Motor|Servos Motor|Induction Motor|
  |7|Box Holder|Mechanical Arm|Vertical side support|Gripper Belt|Robotic clamp|
  |8|Specific size of box|Magnetic Sorting|Optical Sorting|Sensor Sorting||
+
+## Box Transfer Meachine Using Conveyer Belt.
+![](C:\Users\prafu\Desktop\Engg Exploration)
