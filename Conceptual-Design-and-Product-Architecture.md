@@ -9,8 +9,16 @@
 |5||Buzzer After Completion|
 |6||Warning of the Max Load|
 |7||Alert Buzzer for gap of the boxes|
-
-## 2.2 Morphological Chart
+## 2.2 Function Tree
+![2021-06-16 (6)](https://user-images.githubusercontent.com/83605785/122107752-08bd1800-ce39-11eb-84e8-a03e0e8570e2.png)
+## 2.3 Function Clustering
+![Untitled](https://user-images.githubusercontent.com/83605785/122109614-30ad7b00-ce3b-11eb-9161-90481cf5e7d3.png)
+## 2.4 Sub Systems Identified
+***
+1.Box Handling Unit.
+2.Interface Unit
+3.Casing
+## 2.5 Morphological Chart
  |Serial No|Subfunction|Means 1|Means 2|Means 3|Means 4|
  |---------|-----------|-------|-------|-------|-------|
  |1|Sensing The Boxes|Infrared sensor![Infrared Sensor](https://user-images.githubusercontent.com/83605785/120936472-8ee4aa80-c725-11eb-9689-a961ecb37db7.jpg)|Proximity sensor![Proximity Sensor](https://user-images.githubusercontent.com/83605785/120936555-0b778900-c726-11eb-93bc-39cc5f2bc199.jpg)|Ultrasonic sensor![Ultasonic Sensor](https://user-images.githubusercontent.com/83605785/120936586-2d710b80-c726-11eb-8b8f-f60cb2756bdd.jpg)|Electric sensor![Electric Sensor](https://user-images.githubusercontent.com/83605785/120936670-a07a8200-c726-11eb-89ef-b8853aa49a09.jpg)|
