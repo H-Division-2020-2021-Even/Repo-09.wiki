@@ -30,6 +30,8 @@ links are providing ideal movement, pure rotation or sliding
 for example, and are called joints. A linkage modeled as a 
 network of rigid links and ideal joints is called a kinematic 
 chain.
+![Linkage Mechanism](https://user-images.githubusercontent.com/83605785/122112988-1fff0400-ce3f-11eb-945c-22dfce49d046.gif)
+
 ## PUSH-PULL LINKAGE
 The box moving mechanism has a simple mechanism 
 and is operated with a crank and links arrangement. Here the 
