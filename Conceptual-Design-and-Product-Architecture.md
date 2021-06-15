@@ -10,7 +10,7 @@
 |6||Warning of the Max Load|
 |7||Alert Buzzer for gap of the boxes|
 
-## Morphological Chart
+## 2.2 Morphological Chart
  |Serial No|Subfunction|Means 1|Means 2|Means 3|Means 4|
  |---------|-----------|-------|-------|-------|-------|
  |1|Sensing The Boxes|Infrared sensor![Infrared Sensor](https://user-images.githubusercontent.com/83605785/120936472-8ee4aa80-c725-11eb-9689-a961ecb37db7.jpg)|Proximity sensor![Proximity Sensor](https://user-images.githubusercontent.com/83605785/120936555-0b778900-c726-11eb-93bc-39cc5f2bc199.jpg)|Ultrasonic sensor![Ultasonic Sensor](https://user-images.githubusercontent.com/83605785/120936586-2d710b80-c726-11eb-8b8f-f60cb2756bdd.jpg)|Electric sensor![Electric Sensor](https://user-images.githubusercontent.com/83605785/120936670-a07a8200-c726-11eb-89ef-b8853aa49a09.jpg)|
@@ -35,4 +35,12 @@
  |-Score| |4| |14|30|
  |Total| |29|0|13|-7|
 
-## Box Transfer Meachine Using Conveyer Belt.
+## _**2.6 Concept Generation.**_
+***
+## 2.6.1 Concept
+![WhatsApp Image 2021-06-15 at 3 07 39 PM](https://user-images.githubusercontent.com/83605785/122086654-8b39dd80-ce21-11eb-8704-ce93075e0b88.jpeg)
+## 2.6.2 Concept
+![WhatsApp Image 2021-06-15 at 8 41 50 PM](https://user-images.githubusercontent.com/83605785/122087046-f1befb80-ce21-11eb-9a89-e9ebdc0be04f.jpeg)
+## 2.6.3 Concept 
+![WhatsApp Image 2021-06-15 at 8 31 39 PM](https://user-images.githubusercontent.com/83605785/122087242-23d05d80-ce22-11eb-8013-b581575ef3e0.jpeg)
+## 2.6.4 Concept
