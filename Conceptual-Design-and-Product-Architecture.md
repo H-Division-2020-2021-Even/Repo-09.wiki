@@ -23,4 +23,3 @@
  |8|Specific size of box|Magnetic Sorting|Optical Sorting|Sensor Sorting||
 
 ## Box Transfer Meachine Using Conveyer Belt.
-![](C:\Users\prafu\Desktop\Engg Exploration)
