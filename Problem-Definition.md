@@ -29,21 +29,21 @@ Step 1: Prepare a list of design objectives
 |02|Machine should be portable|
 |03|Machine should be hygenic|
 |04|Macine should be user-friendly|
+|05|Machine should be of low weight|
+|06|Machine should be made up of non toxic materials.|
 ### Problem definition version 1.1:-
 Design a fully automatic box transferring machine, which is able to do accurate and hygienic transferring process,it should be portable and user-friendly.
 ## 1.4 Identify Constraints
 Step 1: Prepare a list of design constraints
 |Sl.No|Constraints|
 |-----|-----------|
-|01|Machine should be of low weight|
-|02|Machine should be of 8 cubic feet or less|
-|03|Machine should transfer atleast 3 boxes per minute|
-|05|Machine should work for 3 hours countinuously|
+|01|Machine should be of 8 cubic feet or less|
+|02|Machine should transfer atleast 3 boxes per minute|
+|03|Machine should work for 3 hours countinuously|
 |04|Machine should transfer same size of boxes|
 |05|Machine should work for 3 hours countinuously|
 |06|Machine should be durable for 10 uses|
-|07|Machine should be made up of non-toxic materials|
-|08|Cost of the macine should be within Rs-4000|
+|07|Cost of the macine should be within Rs-4000|
 ### Problem definition version 1.2:-
 Design a fully automatic box transferring machine, which is able to do accurate and hygienic transferring process,it should be portable and user-friendly. Macine should not exceed the volume of 8 cubic feet, should be able to transfer atleast 3 boxes per minute of same size, budget to build should not exceed Rs. 4000 and it should work continuously for 3 hours.
 ## Establish Functions
@@ -53,8 +53,7 @@ Step 1: Prepare a list of design functions
 |01|Transfer the box.|
 |02|Transfering is done corretly to ensure safety.|
 |03|Indicate that process is done.|
-|04|Detect the weight of the box.|
-|05|collect the box.|
+|04|collect the box.|
 ### Problem definition version 1.3:-
 Design a fully automatic box transferring machine, which is able to do accurate and hygienic transferring process,it should be portable and user-friendly. Macine should not exceed the volume of 8 cubic feet, should be able to transfer atleast 3 boxes per minute of same size, budget to build should not exceed Rs. 4000 and it should work continuously for 3 hours. Machine should indicate the user once the transferring of box is completed and should not transfer if the box is weighing more than the maximum limit.
 
