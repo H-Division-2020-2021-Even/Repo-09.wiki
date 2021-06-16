@@ -6,7 +6,7 @@
  |Safety and Hygienic|5|
  |User-friendly|7|
  |Portability|2|
- |Maintanace|3|
+ |Low weightage design|3|
 ## PUGH CHART
  |Design Objectives | Weightage |Design 1|Design 2|Design 3|Design 4|
  |------------------|-----------|--------|--------|--------|--------|
