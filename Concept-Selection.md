@@ -13,9 +13,9 @@
 ## Justification
 |Design No. | Objective |Score allocated| Justification for the score|
 |-----------|-----------|---------------|----------------------------|
-|1|Safety|10|As this design is completely safe for user|
+|1|Safety|10|As this design is completely safe for user and does not cause any trouble during use|
 ||Ease of use|7|Using the machine is easy and user friendly|
 ||Portability|-4|This design is semi-portable|
-||Use of standard parts|0|only the belt is of standard quality|
+||Use of standard parts|0|The belt and electronic parts are of standard quality|
 ||Cost|10|This machine can be built in required budget|
-||Maintenance|3|Maintenance of machine is easy|
+||Maintenance|3|Maintenance of machine is easy and can also be done by user itself|
