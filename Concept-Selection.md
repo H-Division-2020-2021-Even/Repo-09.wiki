@@ -1,25 +1,36 @@
+## Assigning weightage to the objectives
+ |Objectives| Weightage|
+ |----------|----------|
+ |Automatic|5|
+ |Use of non toxic materials|2|
+ |Safety and Hygienic|5|
+ |User-friendly|7|
+ |Portability|2|
+ |Maintanace|3|
 ## PUGH CHART
  |Design Objectives | Weightage |Design 1|Design 2|Design 3|Design 4|
  |------------------|-----------|--------|--------|--------|--------|
- |Cost|5|++|Datum|-|+|
- |Use of Standard parts|2|0|Datum|--|++|
- |Safety|5|++|Datum|+|--|
- |Ease of Use|7|+|Datum|-|-|
+ |Automatic|5|++|Datum|-|+|
+ |Use of non toxic materials|2|0|Datum|--|++|
+ |Safety and hygienic|5|++|Datum|+|--|
+ |User-friendly|7|+|Datum|-|-|
  |Portability|2|--|Datum|++|+|
- |Maintanace|3|+|Datum|++|-|
+ |Low weightage design|3|+|Datum|++|-|
  |+Score| |30| |15|11|
  |-Score| |4| |16|20|
  |Total| |23|0|-1|-9|
 ## Justification
-1.Cost-Cost for design is very less and should be affordable by the user, and also materials should be available in the market to manufacture, we have taken weightage for cost 5. According to designs, design 1 easily affordable.
+1.Automatic-Since the world is moving towards automation so we are also intended to make our project to be automated. Design-1 is perfectly suiting for this objective. 
 
 2.Portability-As we all know that portability of the machines is necessary in small scale and medium scale industries, we have taken weightage for portability 2. So according to chart design 3 is portable and design 1 is semi portable.
 
-3.Use of standard parts-Use of standard quality materials is very necessary so the machines work smoothly and and without causing any trouble during use. According to chart more weightage is for design 1 as it uses less number of parts.
+3.Use of non toxic materials-Use of non toxic materials is very necessary to keep the surrounding environment healthy. According to chart more weightage is for design 1 as it uses less number of parts.
 
-4.Ease of use-When it comes to ease of using the machine by the user, it should be easily usable by any user. According to chart design 1 is more convenient to use and weightage for this is 7.
+4.User-friendly-When it comes to ease of using the machine by the user, it should be easily usable by any user. According to chart design 1 is more convenient to use and weightage for this is 7.
 
-5.Maintance-Maintance of the machines is very necessary to keep it working without causing any issues. In the above chart design 3 has more weightage followed by design 1. The weightage for maintenance is 3.   
+5.Low weight machine-A low weighed machine can be shifted from one place to another which helps user to adjust some space for other machines to.From our analysis we found that Design-1 is best.
+
+6.Safety and hygienic-As our main objective is to keep the environment clean so decided that our project should be safe and hygiene. From chart we found that Design-1 is best for it.      
 
 ## Selected Design.
 
