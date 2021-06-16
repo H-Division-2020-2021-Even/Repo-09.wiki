@@ -1,14 +1,21 @@
 ## PUGH CHART
  |Design Objectives | Weightage |Design 1|Design 2|Design 3|Design 4|
  |------------------|-----------|--------|--------|--------|--------|
- |Aesthetics|3|+|Datum|++|--|
  |Cost|5|++|Datum|-|+|
- |Installation|2|0|Datum|--|++|
+ |Use of Standard parts|2|0|Datum|--|++|
  |Safety|5|++|Datum|+|--|
- |Ease of Use|7|+|Datum|--|++|
- |Maintenance|3|+|Datum|++|--|
- |Space|2|--|Datum|++|-|
- |+Score| |33| |27|23|
- |-Score| |4| |14|30|
- |Total| |29|0|13|-7|
+ |Ease of Use|7|+|Datum|-|-|
+ |Portability|2|--|Datum|++|+|
+ |Maintanace|3|+|Datum|++|-|
+ |+Score| |30| |15|11|
+ |-Score| |4| |16|20|
+ |Total| |23|0|-1|-9|
 ## Justification
+|Design No. | Objective |Score allocated| Justification for the score|
+|-----------|-----------|---------------|----------------------------|
+|1|Safety|10|As this design is completely safe for user|
+||Ease of use|7|Using the machine is easy and user friendly|
+||Portability|-4|This design is semi-portable|
+||Use of standard parts|0|only the belt is of standard quality|
+||Cost|10|This machine can be built in required budget|
+||Maintenance|3|Maintenance of machine is easy|
