@@ -28,9 +28,9 @@
 
 4.User-friendly-When it comes to ease of using the machine by the user, it should be easily usable by any user. According to chart design 1 is more convenient to use and weightage for this is 7.
 
-5.Low weight machine-A low weighed machine can be shifted from one place to another which helps user to adjust some space for other machines to.From our analysis we found that Design-1 is best.
+5.Low weight machine-A low weighed machine can be shifted from one place to another which helps user to adjust some space for other machines to.From our analysis we found that design-1 is best.
 
-6.Safety and hygienic-As our main objective is to keep the environment clean so decided that our project should be safe and hygiene. From chart we found that Design-1 is best for it.      
+6.Safety and hygienic-As our main objective is to keep the environment clean so decided that our project should be safe and hygiene. From chart we found that design-1 is best for it.      
 
 ## Selected Design.
 
