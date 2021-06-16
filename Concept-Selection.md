@@ -11,14 +11,15 @@
  |-Score| |4| |16|20|
  |Total| |23|0|-1|-9|
 ## Justification
-|Design No. | Objective |Score allocated| Justification for the score|
-|-----------|-----------|---------------|----------------------------|
-|1|Safety|10|As this design is completely safe for user and does not cause any trouble during use|
-||Ease of use|7|Using the machine is easy and user friendly|
-||Portability|-4|This design is semi-portable|
-||Use of standard parts|0|The belt and electronic parts are of standard quality|
-||Cost|10|This machine can be built in required budget|
-||Maintenance|3|Maintenance of machine is easy and can also be done by user itself|
+1.Cost-Cost for design is very less and should be affordable by the user, and also materials should be available in the market to manufacture, we have taken weightage for cost 5. According to designs, design 1 easily affordable.
+
+2.Portability-As we all know that portability of the machines is necessary in small scale and medium scale industries, we have taken weightage for portability 2. So according to chart design 3 is portable and design 1 is semi portable.
+
+3.Use of standard parts-Use of standard quality materials is very necessary so the machines work smoothly and and without causing any trouble during use. According to chart more weightage is for design 1 as it uses less number of parts.
+
+4.Ease of use-When it comes to ease of using the machine by the user, it should be easily usable by any user. According to chart design 1 is more convenient to use and weightage for this is 7.
+
+5.Maintance-Maintance of the machines is very necessary to keep it working without causing any issues. In the above chart design 3 has more weightage followed by design 1. The weightage for maintenance is 3.   
 
 ## Selected Design.
 
