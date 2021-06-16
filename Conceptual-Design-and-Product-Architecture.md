@@ -39,4 +39,4 @@
 ## 2.6.3 Concept 
 ![WhatsApp Image 2021-06-15 at 8 31 39 PM](https://user-images.githubusercontent.com/83605785/122087242-23d05d80-ce22-11eb-8013-b581575ef3e0.jpeg)
 ## 2.6.4 Concept
-![6fd7c06f-89af-4578-ac47-c53930a2ac04](https://user-images.githubusercontent.com/83605785/122101144-9ac12280-ce31-11eb-88b4-8b37b173b12a.jpeg)
+![Box Transfer Concept](https://user-images.githubusercontent.com/83605785/122231195-e4fcdf00-ced7-11eb-8b86-85de9a49f97e.jpeg)
