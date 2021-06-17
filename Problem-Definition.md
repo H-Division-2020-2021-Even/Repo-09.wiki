@@ -31,6 +31,7 @@ Step 1: Prepare a list of design objectives
 |04|Macine should be user-friendly|
 |05|Machine should be of low weight|
 |06|Machine should be made up of non toxic materials.|
+|07|Maxhine should be accurate in transfering the number of boxes.|
 ### Problem definition version 1.1:-
 Design a fully automatic box transferring machine, which is able to do accurate and hygienic transferring process,it should be portable and user-friendly.
 ## 1.4 Identify Constraints
