@@ -33,7 +33,7 @@
 ## _**2.6 Concept Generation.**_
 ***
 ## 2.6.1 Concept
-![WhatsApp Image 2021-06-15 at 3 07 39 PM](https://user-images.githubusercontent.com/83605785/122086654-8b39dd80-ce21-11eb-8704-ce93075e0b88.jpeg)
+![WhatsApp Image 2021-06-16 at 4 47 11 PM](https://user-images.githubusercontent.com/83605785/122406339-66b74000-cf9e-11eb-8a93-e10dac6e4577.jpeg)
 ## 2.6.2 Concept
 ![WhatsApp Image 2021-06-15 at 8 41 50 PM](https://user-images.githubusercontent.com/83605785/122101426-e8d62600-ce31-11eb-90eb-b09860d733a5.jpeg)
 ## 2.6.3 Concept 
