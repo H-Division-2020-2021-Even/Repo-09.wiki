@@ -10,9 +10,9 @@
 |6||Warning of the Max Load|
 |7||Alert Buzzer for gap of the boxes|
 ## 2.2 Function Tree
-![2021-06-16 (6)](https://user-images.githubusercontent.com/83605785/122107752-08bd1800-ce39-11eb-84e8-a03e0e8570e2.png)
+![2021-06-17 (3)](https://user-images.githubusercontent.com/83605785/122425710-4fcc1a00-cfad-11eb-9613-21f62da6415e.png)
 ## 2.3 Function Clustering
-![Untitled](https://user-images.githubusercontent.com/83605785/122109614-30ad7b00-ce3b-11eb-9161-90481cf5e7d3.png)
+![2021-06-17 (3)](https://user-images.githubusercontent.com/83605785/122428003-2f9d5a80-cfaf-11eb-8f40-8c8e692ffe6a.png)
 ## 2.4 Sub Systems Identified
 ***
 1. Box Handling Unit.
