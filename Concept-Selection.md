@@ -36,5 +36,5 @@
 
 Concept design 1:
 ***
+![WhatsApp Image 2021-06-16 at 4 47 11 PM](https://user-images.githubusercontent.com/83605785/122436666-a25e0400-cfb6-11eb-9f42-052226fa0753.jpeg)
 
-![WhatsApp Image 2021-06-15 at 3 07 39 PM](https://user-images.githubusercontent.com/83605785/122153784-4a71b100-ce81-11eb-9b18-4534fbfe9ce6.jpeg)
