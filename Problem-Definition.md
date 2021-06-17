@@ -54,7 +54,7 @@ Step 1: Prepare a list of design functions
 |01|Transfer the box.|
 |02|Transfering is done corretly to ensure safety.|
 |03|Indicate that process is done.|
-|04|collect the box.|
+|04|Collect the box.|
 ### Problem definition version 1.3:-
 Design a fully automatic box transferring machine, which is able to do accurate and hygienic transferring process,it should be portable and user-friendly. Macine should not exceed the volume of 8 cubic feet, should be able to transfer atleast 3 boxes per minute of same size, budget to build should not exceed Rs. 4000 and it should work continuously for 3 hours. Machine should indicate the user once the transferring of box is completed and should not transfer if the box is weighing more than the maximum limit.
 
