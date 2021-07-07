@@ -4,9 +4,8 @@
 ### Circuit for completion of transfer of boxes
 ![](blob:https://web.whatsapp.com/03b10327-0763-412f-9f76-cee8398d3843)
 ### Circuit for distance measurement process
-![](blob:https://web.whatsapp.com/25b6049c-fcdb-4446-bda6-e5d0f71b66f5)
+![distance](https://user-images.githubusercontent.com/84003410/124707862-0c632c80-df17-11eb-8165-41c5447d2af8.jpeg)
 ### Final circuit
-![](blob:https://web.whatsapp.com/9fbd94f5-fcb1-4b9e-a24d-f7fa66f1910c)
 ![1 final circuit](https://user-images.githubusercontent.com/84003410/124707603-ac6c8600-df16-11eb-93f1-5b9097d23ece.jpeg)
 
 
