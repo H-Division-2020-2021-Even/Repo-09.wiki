@@ -21,13 +21,15 @@
 
 
 
-## **FLOWCHART.**
+### **FLOWCHART.**
 ### Interface Unit.
 ![Screenshot (100)](https://user-images.githubusercontent.com/84003410/124709635-53eab800-df19-11eb-8f1c-77cfe6574380.png)
 ### Operation Unit.
 ![Screenshot (99)](https://user-images.githubusercontent.com/84003410/124709630-52b98b00-df19-11eb-9458-61a8aaae50ac.png)
 ### Box Handling Unit.
 ![Screenshot (98)](https://user-images.githubusercontent.com/84003410/124709623-50573100-df19-11eb-9cd9-9989b26893c0.png)
+### Flow Chart
+![Screenshot (24)](https://user-images.githubusercontent.com/83605785/124727903-c618c800-df2c-11eb-8a9a-b893a61acf0c.png)
 ### Box Transfer Machine.
 ![MACHINE](https://user-images.githubusercontent.com/84003410/124722773-0164c800-df28-11eb-9a79-ba0494cb3a91.png)
 
