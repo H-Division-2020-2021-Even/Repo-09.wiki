@@ -1,6 +1,7 @@
 ## Circuits used in the machine
 ### Circuit for machine turning on and off by sensing the boxes
-![](blob:https://web.whatsapp.com/20a5bfca-383d-4103-8776-70845401f918)
+
+![motor](https://user-images.githubusercontent.com/84003410/124707868-0ec58680-df17-11eb-8c96-2cb7f72123bb.jpeg)
 ### Circuit for completion of transfer of boxes
 ![](blob:https://web.whatsapp.com/03b10327-0763-412f-9f76-cee8398d3843)
 ### Circuit for distance measurement process
