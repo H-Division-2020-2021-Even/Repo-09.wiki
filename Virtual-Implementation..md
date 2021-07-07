@@ -6,6 +6,8 @@
 ### Box Handling Unit.
 ![Screenshot (98)](https://user-images.githubusercontent.com/84003410/124709623-50573100-df19-11eb-9cd9-9989b26893c0.png)
 ### Box Transfer Machine.
+![MACHINE](https://user-images.githubusercontent.com/84003410/124722773-0164c800-df28-11eb-9a79-ba0494cb3a91.png)
+
 
 
 ## Circuits used in the machine
