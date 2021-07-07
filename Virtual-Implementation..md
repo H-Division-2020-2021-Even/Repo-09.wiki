@@ -16,7 +16,8 @@
 ### Circuit for distance measurement process
 ![DISTANCE](https://user-images.githubusercontent.com/84003410/124713061-ab8b2280-df1d-11eb-9bbb-aef17f84ebce.png)
 ### Final circuit
-![MACHINE](https://user-images.githubusercontent.com/84003410/124713074-b0e86d00-df1d-11eb-9603-c3fa7a994686.png)
+![MACHINE](https://user-images.githubusercontent.com/84003410/124713555-51d72800-df1e-11eb-901b-8d1542e74429.png)
+
 
 
 ## Bill Of Materials
