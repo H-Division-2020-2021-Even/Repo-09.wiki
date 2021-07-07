@@ -6,7 +6,7 @@
 ### Box Handling Unit.
 ![Screenshot (98)](https://user-images.githubusercontent.com/84003410/124709623-50573100-df19-11eb-9cd9-9989b26893c0.png)
 ### Box Transfer Machine.
-![Screenshot (97)](https://user-images.githubusercontent.com/84003410/124709639-55b47b80-df19-11eb-8ffe-debd32ae5354.png)
+
 
 ## Circuits used in the machine
 ### Circuit for machine turning on and off by sensing the boxes
