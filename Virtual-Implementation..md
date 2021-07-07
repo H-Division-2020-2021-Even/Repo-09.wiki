@@ -7,6 +7,8 @@
 ![](blob:https://web.whatsapp.com/25b6049c-fcdb-4446-bda6-e5d0f71b66f5)
 ### Final circuit
 ![](blob:https://web.whatsapp.com/9fbd94f5-fcb1-4b9e-a24d-f7fa66f1910c)
+![1 final circuit](https://user-images.githubusercontent.com/84003410/124707603-ac6c8600-df16-11eb-93f1-5b9097d23ece.jpeg)
+
 
 
 ## Bill Of Materials
