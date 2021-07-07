@@ -1,31 +1,22 @@
 ## **FLOWCHART.**
 ### Interface Unit.
-
 ![Screenshot (100)](https://user-images.githubusercontent.com/84003410/124709635-53eab800-df19-11eb-8f1c-77cfe6574380.png)
 ### Operation Unit.
-
 ![Screenshot (99)](https://user-images.githubusercontent.com/84003410/124709630-52b98b00-df19-11eb-9458-61a8aaae50ac.png)
 ### Box Handling Unit.
-
 ![Screenshot (98)](https://user-images.githubusercontent.com/84003410/124709623-50573100-df19-11eb-9cd9-9989b26893c0.png)
 ### Box Transfer Machine.
-
 ![Screenshot (97)](https://user-images.githubusercontent.com/84003410/124709639-55b47b80-df19-11eb-8ffe-debd32ae5354.png)
 
 ## Circuits used in the machine
 ### Circuit for machine turning on and off by sensing the boxes
-
-![motor](https://user-images.githubusercontent.com/84003410/124707868-0ec58680-df17-11eb-8c96-2cb7f72123bb.jpeg)
+![ON OF](https://user-images.githubusercontent.com/84003410/124713071-afb74000-df1d-11eb-9a5f-2db0b51b910e.png)
 ### Circuit for completion of transfer of boxes
-
-![sensor](https://user-images.githubusercontent.com/84003410/124707871-0ff6b380-df17-11eb-9985-24828176ab98.jpeg)
-
+![SENSOR](https://user-images.githubusercontent.com/84003410/124713067-ad54e600-df1d-11eb-968e-3f8e678e3bdb.png)
 ### Circuit for distance measurement process
-![distance](https://user-images.githubusercontent.com/84003410/124707862-0c632c80-df17-11eb-8165-41c5447d2af8.jpeg)
+![DISTANCE](https://user-images.githubusercontent.com/84003410/124713061-ab8b2280-df1d-11eb-9bbb-aef17f84ebce.png)
 ### Final circuit
-
-![1 final circuit](https://user-images.githubusercontent.com/84003410/124707603-ac6c8600-df16-11eb-93f1-5b9097d23ece.jpeg)
-
+![MACHINE](https://user-images.githubusercontent.com/84003410/124713074-b0e86d00-df1d-11eb-9603-c3fa7a994686.png)
 
 
 ## Bill Of Materials
