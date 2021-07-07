@@ -6,7 +6,7 @@
 ### Circuit for distance measurement process
 ![](blob:https://web.whatsapp.com/25b6049c-fcdb-4446-bda6-e5d0f71b66f5)
 ### Final circuit
-![(blob:https://web.whatsapp.com/9fbd94f5-fcb1-4b9e-a24d-f7fa66f1910c)
+![](blob:https://web.whatsapp.com/9fbd94f5-fcb1-4b9e-a24d-f7fa66f1910c)
 
 
 ## Bill Of Materials
