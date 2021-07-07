@@ -1,17 +1,19 @@
 ## VIRTUAL IMPLEMENTATION
 ***
 ## **3D MODELLING**
-# 1. Stand
+# 1. Conveyer Belt Support
 ![Screenshot (22)](https://user-images.githubusercontent.com/83605785/124723020-3cff9200-df28-11eb-82d2-15028d4ad8fa.png)
-# 2. 
+# 2. Conveyer Belt
 ![Screenshot (17)](https://user-images.githubusercontent.com/83605785/124723024-3d982880-df28-11eb-82b1-a4543fe37c02.png)
-# 3. 
+# 3. Conveyer Frame
 ![Screenshot (16)](https://user-images.githubusercontent.com/83605785/124723049-42f57300-df28-11eb-9a14-18b519569312.png)
-# 4.
+# 4.Single Phase DC Motor
 ![Screenshot (18)](https://user-images.githubusercontent.com/83605785/124723035-3f61ec00-df28-11eb-802c-ccc737cd278f.png)
-# 5.
+# 5.Assembly
 ![Screenshot (21)](https://user-images.githubusercontent.com/83605785/124723043-41c44600-df28-11eb-843b-7ad80535ff89.png)
-# 6.
+
+# Final Model
+***
 ![Screenshot (19)](https://user-images.githubusercontent.com/83605785/124723042-41c44600-df28-11eb-84de-20d98ae674fd.png)
 
 
