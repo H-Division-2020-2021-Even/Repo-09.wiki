@@ -1,6 +1,7 @@
-## 2.3 Function Clustering
+##  Function Clustering
+***
 ![2021-06-17 (4)](https://user-images.githubusercontent.com/83605785/122440528-44cbb680-cfba-11eb-843c-f3901aefce3f.png)
-## 2.4 Sub Systems Identified
+## Sub Systems Identified
 ***
 1. Box Handling Unit.
 1. Box Operating Unit.
