@@ -1,1 +1,1 @@
-f. Attachments of all the 3D part model (.ipt files) and assembly (.iam files). Also make a zip folder of all files and upload it.
+https://github.com/H-Division-2020-2021-Even/Repo-09/blob/497bc1f6b28e585fa98388a04c6891cf5f74ffff/Incline%20(2).zip
