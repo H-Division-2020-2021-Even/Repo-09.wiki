@@ -1,0 +1,1 @@
+## d. BOM(Bill of material) of each subsystem and  entire system. 
