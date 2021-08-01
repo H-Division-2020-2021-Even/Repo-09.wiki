@@ -3,14 +3,14 @@ Volume = lbh = 1000 cm^3.
 
 Density of the Rubber Sheet = 1.522 g/cm^3.
 
+Force = (Mass)(Acceleration due to gravity) 
+      = (1.522)(9.81)
+      = 14.9 N
+
 Mass = Density of the Rubber sheet *volume 
      =(1.522)(1000) 
      = 1522 g 
      = 1.522 kg
-
-Force = (Mass)(Acceleration due to gravity) 
-      = (1.522)(9.81)
-      = 14.9 N
 
 Torque = (Force)(Radius) 
        = (0.5)(14.9) 
@@ -26,7 +26,7 @@ Total Torque = Torque * fos
 
 
 
-# Battery Sizing:
+## Battery Sizing:
 |SL NO|COMPONENTS|CAPACITY|QUANTITY|TOTAL CAPACITY|
 |-----|----------|--------|--------|--------------|
 |1|DC motor|12V,300mA|1|300mA|
@@ -45,7 +45,7 @@ Current = 1125*1.2
 
 Number of hours of operation = 3
 
-Required current = 1350 * 3 
-                 = 4050 mAh
+Required current = 1350 * 2
+                 = 2700 mAh
 
-Therefore, required current to run machine is 4 Ah.
+Therefore, required current to run machine is 3 Ah.
