@@ -22,3 +22,6 @@
 ##  7.Conveyer attached to Rollers
 ![Screenshot (21)](https://user-images.githubusercontent.com/83605785/124723043-41c44600-df28-11eb-843b-7ad80535ff89.png)
 
+# Final 3D Model
+***
+![Screenshot (57)](https://user-images.githubusercontent.com/83605785/127232412-5815de63-ea2c-4702-925a-e2d0358d56af.png)
