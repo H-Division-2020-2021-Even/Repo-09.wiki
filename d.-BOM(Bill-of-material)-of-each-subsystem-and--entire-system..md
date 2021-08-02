@@ -15,7 +15,15 @@
 |01|PIR Sensor|pyroelectric sensor|Senses the object passing through it|1||
 |02|LED|Indium gallium nitride|For indication process|1||
 |03|Resistor|-|Used to limit the current supply|1||
+## Interface and Casing Unit
 
+|si.no| Part Name |The material part made up of| Description about part |Quantity required |Cost| 
+|-----|-----------|----------------------------|------------------------|------------------|----|
+|01|PIR-Sensor|pyroelectric sensor|Senses the object passing through it|1||
+|02|DC Geared Motor|-|12 V, 10 rpm|1||
+|03|LED|Indium gallium nitride|For indication process|1||
+|04|Switch|Plastic or Metal|Used for On and Off|1||
+|05|Resistor|-|Used to limit the current supply|1||
 ## Final Bill Of Materials
 
 |si.no| Part Name |The material part made up of| Description about part |Quantity required |Cost| 
@@ -35,12 +43,3 @@
 |13.|Screws|Metal|1or2 inches|-||
 |14.|Base support| Acrylic Sheet|Stand|4||
 
-## Interface and Casing Unit
-
-|si.no| Part Name |The material part made up of| Description about part |Quantity required |Cost| 
-|-----|-----------|----------------------------|------------------------|------------------|----|
-|01|PIR-Sensor|pyroelectric sensor|Senses the object passing through it|1||
-|02|DC Geared Motor|-|12 V, 10 rpm|1||
-|03|LED|Indium gallium nitride|For indication process|1||
-|04|Switch|Plastic or Metal|Used for On and Off|1||
-|05|Resistor|-|Used to limit the current supply|1||
